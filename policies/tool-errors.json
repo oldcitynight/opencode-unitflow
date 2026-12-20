@@ -1,0 +1,3 @@
+{ "version": 1, "mode": "blacklist", "rules": [
+  { "pluginId": "opencode-unitflow/native", "ruleId": "confinement", "toolId": "bash", "errorCode": "DIRECT_SANDBOX_UNAVAILABLE", "reason": "No sandbox passed the confinement probes." }
+] }

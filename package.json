@@ -1,0 +1,74 @@
+{
+  "name": "opencode-unitflow",
+  "version": "0.1.0-rc2",
+  "description": "Level-1 OpenCode host plugin for UnitFlowCore with 10-slot compatibility lines and optional loopback-guarded Companion Web UI",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "keywords": [
+    "unitflow",
+    "opencode",
+    "workflow",
+    "plugin",
+    "sandbox",
+    "audit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oldcitynight/opencode-unitflow.git"
+  },
+  "homepage": "https://github.com/oldcitynight/opencode-unitflow#readme",
+  "bugs": {
+    "url": "https://github.com/oldcitynight/opencode-unitflow/issues"
+  },
+  "os": [
+    "linux",
+    "win32",
+    "darwin"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./tui": "./tui.mjs",
+    "./host": "./adapter/opencode-host.mjs",
+    "./web-ui": "./adapter/web-ui-companion.mjs",
+    "./package.json": "./package.json"
+  },
+  "main": "./index.mjs",
+  "dependencies": {
+    "unitflow-core": "^0.1.0-rc2",
+    "zod": "4.6.7",
+    "undici": "8.11.2"
+  },
+  "optionalDependencies": {
+    "koffi": "^3.1.1",
+    "@microsoft/mxc-sdk": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0 <3.0.0",
+    "@opencode-ai/plugin": ">=1.16.0 <2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    },
+    "@opencode-ai/plugin": {
+      "optional": true
+    }
+  },
+  "files": [
+    "index.mjs",
+    "tui.mjs",
+    "adapter",
+    "platform",
+    "compat",
+    "policies",
+    "OPENCODE-COMPATIBILITY.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

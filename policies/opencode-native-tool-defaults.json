@@ -1,0 +1,7 @@
+{
+  "nativeTools": [
+    { "family": "workspace", "origin": "native", "tools": ["read", "grep", "glob", "workspace_status", "workspace_diff"], "roles": ["executor", "preplanning", "result_work"], "reason": "Read and search pinned public workspace evidence." },
+    { "family": "workspace_changes", "origin": "native", "tools": ["apply_patch", "edit", "write", "bash"], "roles": ["executor", "result_work"], "reason": "Execute an explicitly bound operation inside a confined process." }
+  ],
+  "nativeRoleDefaults": { "preplanning": { "add": ["apply_patch", "edit", "write", "bash"] } }
+}
